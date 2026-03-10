@@ -1,0 +1,9 @@
+environment          = "prod"
+dockerhub_username   = "3020244252"
+jenkins_host_port    = 8083
+postgres_host_port   = 5435
+minikube_profile     = "ecom-prod"
+namespace            = "prod"
+frontend_port        = 3200
+product_service_port = 3201
+order_service_port   = 3202

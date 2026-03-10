@@ -1,0 +1,9 @@
+environment          = "staging"
+dockerhub_username   = "3020244252"
+jenkins_host_port    = 8082
+postgres_host_port   = 5434
+minikube_profile     = "ecom-staging"
+namespace            = "staging"
+frontend_port        = 3100
+product_service_port = 3101
+order_service_port   = 3102

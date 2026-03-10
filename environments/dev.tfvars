@@ -1,0 +1,10 @@
+environment          = "dev"
+dockerhub_username   = "3020244252"
+jenkins_host_port    = 18081
+jenkins_agent_port   = 15000
+postgres_host_port   = 15433
+minikube_profile     = "ecom-dev"
+namespace            = "dev"
+frontend_port        = 3000
+product_service_port = 3001
+order_service_port   = 3002
